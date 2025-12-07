@@ -1,0 +1,4 @@
+C:\Users\georg\OneDrive\Desktop\МЕГА ДЗ\Дз1\Дз1\obj\Debug\Дз1.csproj.AssemblyReference.cache
+C:\Users\georg\OneDrive\Desktop\МЕГА ДЗ\Дз1\Дз1\obj\Debug\Дз1.Properties.Resources.resources
+C:\Users\georg\OneDrive\Desktop\МЕГА ДЗ\Дз1\Дз1\obj\Debug\Дз1.csproj.GenerateResource.cache
+C:\Users\georg\OneDrive\Desktop\МЕГА ДЗ\Дз1\Дз1\obj\Debug\Дз1.csproj.CoreCompileInputs.cache

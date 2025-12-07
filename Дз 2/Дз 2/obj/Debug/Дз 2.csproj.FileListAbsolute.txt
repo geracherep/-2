@@ -1,0 +1,11 @@
+C:\Users\georg\OneDrive\Desktop\МЕГА ДЗ\Дз 2\Дз 2\bin\Debug\Дз 2.exe.config
+C:\Users\georg\OneDrive\Desktop\МЕГА ДЗ\Дз 2\Дз 2\bin\Debug\Дз 2.exe
+C:\Users\georg\OneDrive\Desktop\МЕГА ДЗ\Дз 2\Дз 2\bin\Debug\Дз 2.pdb
+C:\Users\georg\OneDrive\Desktop\МЕГА ДЗ\Дз 2\Дз 2\obj\Debug\Дз 2.csproj.AssemblyReference.cache
+C:\Users\georg\OneDrive\Desktop\МЕГА ДЗ\Дз 2\Дз 2\obj\Debug\Дз_2.Properties.Resources.resources
+C:\Users\georg\OneDrive\Desktop\МЕГА ДЗ\Дз 2\Дз 2\obj\Debug\Дз 2.csproj.GenerateResource.cache
+C:\Users\georg\OneDrive\Desktop\МЕГА ДЗ\Дз 2\Дз 2\obj\Debug\Дз 2.csproj.CoreCompileInputs.cache
+C:\Users\georg\OneDrive\Desktop\МЕГА ДЗ\Дз 2\Дз 2\obj\Debug\Дз 2.exe
+C:\Users\georg\OneDrive\Desktop\МЕГА ДЗ\Дз 2\Дз 2\obj\Debug\Дз 2.pdb
+C:\Users\georg\OneDrive\Desktop\МЕГА ДЗ\Дз 2\Дз 2\obj\Debug\Дз_2.Form1.resources
+C:\Users\georg\OneDrive\Desktop\МЕГА ДЗ\Дз 2\Дз 2\obj\Debug\Дз_2.Form2.resources
